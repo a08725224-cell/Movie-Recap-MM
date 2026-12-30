@@ -1,0 +1,13 @@
+{
+  "appId": "com.htangbue.movierecapmm",
+  "appName": "Movie Recap MM",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "backgroundColor": "#070b14"
+  }
+}
