@@ -1,0 +1,14 @@
+{
+  "name": "movie-recap-mm",
+  "version": "1.0.0",
+  "description": "Movie Recap MM — Powered by Htang Bue",
+  "author": "Htang Bue",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
